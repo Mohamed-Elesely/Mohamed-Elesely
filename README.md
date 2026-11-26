@@ -39,11 +39,6 @@ Software Engineering graduate from Cairo, Egypt. I test web and API products end
 | [MEDB](https://github.com/Mohamed-Elesely/MEDB) | Android app built with the MVVM pattern. | Java, MVVM |
 | [Bank-System](https://github.com/Mohamed-Elesely/Bank-System) | Bank system practice project. | Java |
 
-## 🌱 Currently
-
-- Looking for a QA Engineer or Software Tester role in Cairo, open to relocation.
-- Growing my automation work with Selenium and Playwright.
-
 ## 📫 Find me
 
 [LinkedIn](https://www.linkedin.com/in/mohamed-elesely-42b24621b)
